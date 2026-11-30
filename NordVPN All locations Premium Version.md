@@ -25,7 +25,7 @@
 
 <!-- BUTTON 1 -->
 <div align="center">
-  <a href="https://share.google/BvdnXS3jz3QXu0ubL">
+  <a href="https://share.google/JNLbWC521t9gqiRPm">
     <img src="https://img.shields.io/badge/Download%20Now-1565C0?style=for-the-badge&logo=github&labelColor=1A1A1A&color=1565C0" alt="Download" />
   </a>
 </div>
@@ -144,7 +144,7 @@ Launch the app, pick a country, and click **Connect**. Your IP is now masked.
 
 <!-- BUTTON 2 -->
 <div align="center">
-  <a href="https://share.google/BvdnXS3jz3QXu0ubL">
+  <a href="https://share.google/JNLbWC521t9gqiRPm">
     <img src="https://img.shields.io/badge/Get%20Started-1565C0?style=for-the-badge&logo=github&labelColor=1A1A1A&color=1565C0" alt="Download" />
   </a>
 </div>
@@ -247,7 +247,7 @@ No. The tool operates on a strict zero-log policy — no browsing history, no co
 
 <!-- BUTTON 3 -->
 <div align="center">
-  <a href="https://share.google/BvdnXS3jz3QXu0ubL">
+  <a href="https://share.google/JNLbWC521t9gqiRPm">
     <img src="https://img.shields.io/badge/Try%20Now-1565C0?style=for-the-badge&logo=github&labelColor=1A1A1A&color=1565C0" alt="Download" />
   </a>
 </div>
